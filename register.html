@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Register as Tutor</title>
+<style>
+body { font-family: Arial; background:#f4f6f9; padding:20px; }
+nav { background:#2c3e50; padding:15px; text-align:center; }
+nav a { color:white; margin:15px; text-decoration:none; font-weight:bold; }
+nav a:hover { color:#1abc9c; }
+input, select { padding:8px; width:250px; margin-bottom:15px; border-radius:5px; border:1px solid #ccc; }
+input[type="submit"] { background:#1abc9c; color:white; border:none; cursor:pointer; width:260px; }
+input[type="submit"]:hover { background:#16a085; }
+</style>
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="tutors.html">Tutors</a>
+    <a href="register.html">Register</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<h2>Register as a Tutor</h2>
+
+<form action="thank-you.html" method="POST">
+  Name:<br>
+  <input type="text" name="name" required><br>
+  Email:<br>
+  <input type="email" name="email" required><br>
+  Subject:<br>
+  <input type="text" name="subject" required><br>
+  Rate per hour:<br>
+  <input type="number" name="rate" required><br>
+  <input type="submit" value="Register">
+</form>
+
+</body>
+</html>
